@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Обои Даром</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="Head">
+        <div class="logo">
+            <p class="L">Обои Даром</p>
+        </div>
+        <div class="buttons">
+            <a class="BTNH" href="#glavnaya">Главная</a>
+            <a class="BTNH" href="#calculate">Калькулятор</a>
+            <a class="BTNH" href="#contacts">Контакты</a>
+            <button class="BTNHM" onclick="burger()"><img class="burg" src="./img/icons8-меню-240.png"></button>
+        </div>
+
+        
+    </div>
+<div class="catM">
+            <a class="catBM" href="#glavnaya">Главная</a>
+            <a class="catBM" href="#calculate">Калькулятор</a>
+            <a class="catBM" href="#contacts">Контакты</a>
+        </div>
+    <div class="slider-container">
+        <div class="slider-images">
+            <div class="slide active">
+                <img src="./img/poster1.png">
+            </div>
+            <div class="slide">
+                <img src="./img/poster5.png">
+            </div>
+            <div class="slide">
+                <img src="./img/poster2.png">
+            </div>
+            <div class="slide">
+                <img src="./img/poster3.png">
+            </div>
+            <div class="slide">
+                <img src="./img/poster4.png">
+            </div>
+        </div>
+        <div class="slider-indicators">
+            <div class="indicator active" data-index="0"></div>
+            <div class="indicator" data-index="1"></div>
+            <div class="indicator" data-index="2"></div>
+            <div class="indicator" data-index="3"></div>
+            <div class="indicator" data-index="4"></div>
+        </div>
+    </div>
+
+    <div id="glavnaya" class="main">
+        <div class="box1">
+        <p class="Zagolovok">Обои-Даром — весь ассортимент по честным ценам</p>
+        <div class="txtbox1">
+            <p class="text">    Мы — небольшой, но очень дружелюбный магазин в Краснодаре.<br>У нас нет огромных наценок, дорогих витрин и толпы менеджеров в костюмах.<br> Поэтому цены ниже, чем в сетевых гипермаркетах.</p>
+            <p class="text">    Ассортимент обновляется часто, потому что мы любим привозить новые расцветки и позиции. То, что было на прошлой неделе, сегодня может закончиться. Но появится что-то ещё более интересное.</p>
+        </div>
+        </div>
+
+        <div class="box1">
+        <p class="Zagolovok">Наши обои</p>
+        <div class="boxic">
+        <div class="txtbox2">
+            <p id="glav" class="text">    Только качественные обои — винил на флизелине, супер-моющиеся, под покраску и яркие фотообои. </p>
+            <p id="glav" class="text">    В наличии классика, минимализм, лофт, сканди и детские расцветки. Приезжайте смотреть и выбирать — цвет на фото не передать.</p>
+            <p id="glav" class="text">    У нас найдётся то, чего вы не ожидали увидеть за такие деньги. Можем посоветовать мастера и дать советы для комфортного ремонта.</p>
+        </div>
+        <img class="photos" src="./img/photo1.png">
+        </div>
+        </div>
+
+        <div class="box1">
+        <p class="Zagolovok">Фартуки для кухни</p>
+        <div class="boxic2">
+            <img class="photos" src="./img/photo2.png">
+        <div class="txtbox2">
+            <p id="glav" class="text">        Прочные пластиковые фартуки для кухни — не боятся жира, брызг и перепадов температуры, легко моются.</p>
+            <p id="glav" class="text">    Один размер — 3 на 0,6, подходит под стандартную рабочую зону над столешницей.</p>
+            <p id="glav" class="text">    В наличии спокойные однотонные варианты, имитация плитки, камня и кирпичной кладки. Приезжайте смотреть — цвет и фактуру лучше оценить вживую.</p>
+        </div>
+    
+        </div>
+        </div>
+
+        <div class="box1">
+        <p class="Zagolovok">Панели и напольный плинтус</p>
+        <div class="boxic">
+        <div class="txtbox2">
+            <p id="glav" class="text">    В ассортименте рейки разной ширины и рисунка, плинтусы от узких до высоких.</p>
+            <p id="glav" class="text">    Качественные декоративные рейки для стен. А также напольный плинтус: пластик, дюрополимер, цветные и под покраску — закрывает стык и скрывает провода.</p>
+            <p id="glav" class="text">    Приезжайте смотреть и выбирать — удобно приложить к стене и полу прямо в магазине.</p>
+        </div>
+        <img class="photos" src="./img/photo3.png">
+        </div>
+        </div>
+
+        <div class="box1">
+        <p class="Zagolovok">Потолочный плинтус, клей и инструменты</p>
+        <div class="boxic2">
+            <img class="photos" src="./img/photo4.png">
+        <div class="txtbox2">
+            <p id="glav" class="text">    Потолочный плинтус из пенопласта и дюрополимера. Визуально выравнивают углы и добавляют интерьеру законченный вид.</p>
+            <p id="glav" class="text">    Клеи для обоев и плинтусов — универсальные и специальные составы, подходят под разные типы поверхностей.</p>
+            <p id="glav" class="text">    Инструменты для поклейки: кисточки и валики, ванночки для краски и клея, шпатели. Можно собрать полный набор под одну задачу.</p>
+        </div>
+    
+        </div>
+        </div>
+        <div class="box1">
+            <p class="Zagolovok">Бренды, с которыми мы работает</p>
+        
+        <div class="brends">
+            <img class="brend" src="./img/brend1.png">
+            <img class="brend" src="./img/brend2.png">
+            <img class="brend" src="./img/brend3.png">
+            <img class="brend" src="./img/brend4.png">
+            <img class="brend" src="./img/brend5.png">
+            <img class="brend" src="./img/brend6.png">
+            <img class="brend" src="./img/brend7.png">
+            <img class="brend" src="./img/brend8.png">
+        </div>
+        </div>
+
+        <div id="calculate" class="box1">
+            <p class="Zagolovok">Калькултор расчета обоев</p>
+
+            <div class="calcbox">
+                <div class="calcinput">
+                    <p class="Zagolovok">Укажите размеры комнаты:</p>
+                    <div class="Gcalcinput">
+                        <div class="IB1">
+                            <input class="IT1" id="lengthR" type="number" step="0.01" placeholder="Длина (м)">
+                            <input class="IT1" id="widthR" type="number" step="0.01" placeholder="Ширина (м)">
+                            <input class="IT1" id="heightR" type="number" step="0.01" placeholder="Высота (м)">
+                        </div>
+                        <div class="IB2">
+                            <div class="IBB2">
+                            <p class="ocna">Окна:</p>
+                            <input class="IT2" id="collW" type="number" step="1" placeholder="Количество">
+                            <input class="IT2" id="widthW" type="number" step="0.01" placeholder="Ширина (м)">
+                        </div></div>
+                        <div class="IB3">
+                            <div class="IBB3">
+                            <p class="ocna2">Подбор:</p>
+                            <div class="yesno">
+                            <button class="pattern-btn" data-choice="yes">Да</button>
+                            <button class="pattern-btn" data-choice="no">Нет</button>
+                        </div>
+                            <button class="raschet" onclick="rasch()">Рассчитать</button>        
+                    </div></div>
+                    </div>
+                </div>
+                <div class="calcenter">
+                    <p class="Zagolovok">Нужно рулонов:</p>
+                    <span id="collRoll">0</span>
+                    <p class="esli">если точнее <span id="tochnee">0</span></p>
+                </div>
+            </div>
+        </div>
+
+        <div class="box1">
+            <p class="Zagolovok">Где мы находимся?</p>
+            <div class="gde">
+                <div class="TPP">
+                    <p class="text">    Магазин Обои Даром находится в Краснодаре по адресу: ул. Уральская, 212/4, цокольный этаж</p>
+                    <img class="gdephoto" src="./img/photo5.png">
+                </div>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2819.0816270026176!2d39.119820899590025!3d45.0435654!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40f05b801f537c77%3A0x455930f13bb6e15e!2z0J7QsdC-0Lgg0LTQsNGA0L7QvA!5e0!3m2!1sru!2sru!4v1781018640489!5m2!1sru!2sru" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+
+        </div>
+
+        <div id="contacts" class="foot">
+            <div class="oneF">
+                <p class="L2">Обои Даром</p>
+                <p class="textF">Все права защищены ©</p>
+            </div>
+            <div class="twoF">
+                <a href="#glavnaya" class="BTNF">Главная</a>
+                <a href="#calculate" class="BTNF">Калькулятор</a>
+                <a href="#contacts" class="BTNF">Контакты</a>
+            </div>
+            <div class="threeF">
+                <p class="textF">Телефон:</p>
+                <p class="textF">8 (939) 951 52-57:</p>
+            </div>
+            <div class="fourF">
+                <p class="textF">Контакты:</p>
+                <div class="sicss">
+                <a href="" class="socs"><img class="soc" src="./img/whatsapp 1.png"></a>
+                <a href="" class="socs"><img class="soc" src="./img/Max_logo-1024x1024 1.png"></a>
+                <a href="" class="socs"><img class="soc" src="./img/telegram 1.png"></a>
+            </div>
+            </div>
+        </div>
+</body>
+<script src="script.js"></script>
+</html>
